@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nishit Parikh | Cybersecurity</title>
+  <meta name="description" content="Nishit Parikh is a cybersecurity student at Seneca Polytechnic in Toronto, looking for a co-op in security, networking or infrastructure." />
+  <meta name="theme-color" content="#020817" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2316181d'/><path d='M14 46V25h9v-7h18v7h9v21z' fill='%23f8fafc'/><path d='M22 46v-9m7 9v-9m7 9v-9m7 9v-9' stroke='%2316181d' stroke-width='3'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="backdrop" aria-hidden="true"></div>
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="cable-tag" id="cableTag" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <a class="header-name" href="#top">Nishit Parikh</a>
+    <div class="header-right">
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span id="menuWord">Menu</span><i></i></button>
+    </div>
+  </header>
+  <div class="menu-shade" id="menuShade"></div>
+  <nav class="menu" id="menu" aria-label="Main">
+    <a href="#top">Home</a>
+    <a href="#whoami">whoami</a>
+    <a href="#skills">Skills</a>
+    <a href="#operations">Operations</a>
+    <a href="#exercises">Field exercises</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#channel">Secure channel</a>
+  </nav>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="thin">Hi, I am</p>
+        <h1>Nishit <br />Parikh</h1>
+        <p class="thin">A Cybersecurity Student</p>
+        <div class="hero-btns">
+          <div>
+            <a class="btn btn-icon" href="https://github.com/nishit-parikh" target="_blank" rel="noopener" aria-label="GitHub"><svg class="fill" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg></a>
+            <a class="btn btn-icon" href="#channel" data-mail aria-label="Email me"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" /></svg></a>
+            <a class="btn btn-icon" href="https://www.linkedin.com/in/nishit-parikh-13b10833b/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="fill" viewBox="0 0 24 24"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2ZM8 19H5V9.6h3ZM6.500 8.300a1.700 1.700 0 1 1 0-3.500 1.700 1.700 0 0 1 0 3.500ZM19 19h-3v-4.600c0-1.200-.4-2-1.500-2-.8 0-1.300.6-1.500 1.100-.1.200-.1.500-.1.700V19h-3V9.600h3v1.300c.4-.7 1.100-1.500 2.700-1.500 2 0 3.400 1.300 3.400 4Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+      <a class="mouse" href="#whoami" aria-label="Scroll down"><i></i></a>
+    </section>
+
+    <section class="section" id="whoami">
+      <h2>whoami</h2>
+      <div class="panel about">
+        <h3>Identity verified</h3>
+        <p>
+          I'm Nishit Parikh, a cybersecurity student at Seneca Polytechnic in Toronto.
+          I work on the defensive side of security. That means designing networks that are segmented by default,
+          controlling exactly what is allowed to talk to what, and putting detection in front of every connection that matters.
+        </p>
+        <p>
+          I design and harden networks. I segment them, put intrusion prevention and web application
+          firewalls in the path of every connection, and automate the controls so they stay consistent.
+        </p>
+        <p>
+          I like work that sits between engineering and security: building the infrastructure, testing it the way an
+          attacker would, and turning what I learn into detection rules, automation and clear documentation.
+        </p>
+        <p>
+          I'm most interested in network defense, intrusion prevention, identity &amp; access management,
+          security automation and the safe use of AI agents in engineering. I'm looking for a <span class="nb">co-op</span>
+          on a security, network or infrastructure team.
+        </p>
+        <div class="school">
+          <h4>Seneca Polytechnic</h4>
+          <p>Cybersecurity, Toronto, ON</p>
+          <ul class="chips">
+            <li>Network security architecture</li>
+            <li>Intrusion detection &amp; prevention</li>
+            <li>Identity &amp; access management</li>
+            <li>Security automation</li>
+            <li>AI &amp; agentic systems</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>Skills</h2>
+      <p class="hint">The tools and technologies I work with, grouped by what I use them for.</p>
+      <div class="strands" id="skillList"></div>
+    </section>
+
+    <section class="section" id="operations">
+      <h2>Operations</h2>
+      <p class="hint">The largest systems I've designed and built. Open one for the full briefing: architecture, decisions and results.</p>
+      <div class="grid" id="projectList"></div>
+    </section>
+
+    <section class="section" id="exercises">
+      <h2>Field exercises</h2>
+      <p class="hint">The regular hands-on work behind the bigger projects: networks, identity, testing and risk.</p>
+      <div class="grid" id="exerciseList"></div>
+    </section>
+
+    <section class="section" id="certifications">
+      <h2>Certifications</h2>
+      <div class="panel cert">
+        <h3>AI Agent Security &amp; Prompt Injection with IBM</h3>
+        <p class="issued">Issued by ProoV, 22 December 2026<br />Certificate PRV-2026-FC1A32CF</p>
+        <p>
+          I attacked an AI sales assistant with prompt injection, then redesigned it so customer data stays safe
+          even when the model obeys the attacker. I wrote the security requirements and reviewed every change,
+          and IBM Bob wrote the code.
+        </p>
+        <ul>
+          <li>It reads only the account a visitor has proved is theirs.</li>
+          <li>Discounts above 10% and every email wait for a person to approve them.</li>
+          <li>Contact form text goes through a separate reader that has no tools.</li>
+          <li>Links to outside sites are removed from every reply.</li>
+        </ul>
+        <p class="result">All five attacks blocked, with all nine tests passing.</p>
+        <div class="cert-btns">
+          <a class="btn btn-solid" href="https://goproov.com/verify/fc1a32cf2d9471c625b6cf16ec5dc9a521f4936a5107f29e7f3a10cd2340210f" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="m8 12 3 3 5-6" /></svg>Verify certificate</a>
+          <a class="btn" href="https://github.com/nishit-parikh/ai-sales-assistant" target="_blank" rel="noopener"><svg class="fill" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>View the code</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="channel">
+      <h2>Secure channel</h2>
+      <form class="panel form" id="form">
+        <h3>Establish a secure channel.</h3>
+        <p>
+          I'm looking for a cybersecurity, networking or infrastructure <span class="nb">co-op</span>.
+          If your team needs someone who builds defenses, tests them properly and documents everything, let's talk.
+        </p>
+        <p>Email me directly at <button class="email" id="emailAddr" type="button" title="Copy address">parikhnishit2036@gmail.com</button> or write your message here.</p>
+        <div class="fields">
+          <label>Full name<input name="name" autocomplete="name" placeholder="Your name" required /></label>
+          <label>Company<input name="company" autocomplete="organization" placeholder="Where you work" /></label>
+          <label class="wide">Your message<textarea name="message" rows="5" placeholder="Tell me about the role or project" required></textarea></label>
+        </div>
+        <p class="fine">Opens in Gmail, ready to send. Prefer <button type="button" id="outlookBtn">Outlook</button> or <button type="button" id="mailApp">your mail app</button>?</p>
+        <button class="send" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Nishit Parikh. All rights reserved.</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/nishit-parikh-13b10833b/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="fill" viewBox="0 0 24 24"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.600v16.800A1.600 1.600 0 0 0 3.600 22h16.800a1.600 1.600 0 0 0 1.600-1.600V3.600A1.600 1.600 0 0 0 20.400 2ZM8 19H5V9.600h3ZM6.500 8.300a1.700 1.700 0 1 1 0-3.500 1.700 1.700 0 0 1 0 3.500ZM19 19h-3v-4.600c0-1.200-.4-2-1.500-2-.8 0-1.300.6-1.500 1.100-.1.200-.1.500-.1.700V19h-3V9.600h3v1.300c.4-.7 1.100-1.500 2.700-1.500 2 0 3.400 1.300 3.400 4Z" /></svg></a>
+      <button type="button" id="copyEmail" aria-label="Copy my email address"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" /></svg></button>
+    </div>
+    <div class="foot-links"><a href="#top">Back to top</a></div>
+  </footer>
+
+  <div class="rail" id="rail" aria-hidden="true">
+    <div class="rail-fill" id="railFill"></div>
+    <svg class="rail-plug" id="railPlug" viewBox="0 0 26 40"><path d="M10 0h6v10h-6z" fill="var(--rail)"/><path d="M6 8h14l3 5v9H3v-9z" fill="var(--rail)"/><path d="M5 22h16v15H5z" fill="#eef1f5"/><path d="M8 28v9m3.300-9v9m3.400-9v9m3.300-9v9" stroke="#c9962a" stroke-width="1.600"/></svg>
+  </div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle" data-lenis-prevent>
+      <div class="modal-bar">
+        <a class="btn btn-solid" id="repo" target="_blank" rel="noopener" hidden><svg class="fill" viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" /></svg>View on GitHub</a>
+        <button class="modal-x" id="modalClose" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12" /></svg></button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="content.js"></script>
+  <script src="covers.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
